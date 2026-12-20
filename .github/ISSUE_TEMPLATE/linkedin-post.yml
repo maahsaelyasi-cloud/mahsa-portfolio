@@ -1,8 +1,6 @@
 name: "انتشار پست لینکدین در پرتفولیو"
 description: "اطلاعات پستی را که قبلاً در لینکدین منتشر کرده‌اید وارد کنید تا به مقاله‌ای مستقل و قابل ایندکس در سایت تبدیل شود."
 title: "[LinkedIn] "
-labels:
-  - linkedin-post
 body:
   - type: input
     id: title
