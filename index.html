@@ -408,6 +408,70 @@ h1,h2,h3,h4{color:var(--navy);font-weight:800;line-height:1.45}
   .connect-panel{padding:36px 22px}
 }
 
+
+/* ---------- 2026 visual refinement ---------- */
+:root{
+  --warm:#FBFAF7;
+  --emerald:#147A63;
+  --emerald-dark:#0E624F;
+  --line:#E2E7E9;
+  --shadow:0 28px 72px rgba(20,40,63,.13);
+}
+body{letter-spacing:-.12px}
+.header{background:rgba(251,250,247,.92)}
+.logo-mark{box-shadow:0 8px 18px rgba(20,40,63,.18)}
+.hero{padding-top:172px;padding-bottom:112px;background:linear-gradient(135deg,#FBFAF7 0%,#F2F4F0 58%,#EAF2ED 100%)}
+.hero::before{opacity:.55;background-size:64px 64px}
+.hero-grid{gap:72px}
+.hero h1{letter-spacing:-1.1px}
+.hero-lead{font-weight:600;line-height:2}
+.hero-photo{border:7px solid rgba(255,255,255,.82);box-shadow:0 30px 80px rgba(20,40,63,.17)}
+.hero-arch{opacity:.82}
+.hero-float{transform:none}
+.sec{padding-top:112px;padding-bottom:112px}
+.sec-head{margin-bottom:46px}
+.sec-head h2{letter-spacing:-.5px}
+.exp-card,.proj-card,.ach-card,.tl-card,.article-card,.edu-card{box-shadow:0 8px 28px rgba(20,40,63,.045)}
+.exp-card:hover,.proj-card:hover,.ach-card:hover,.tl-card:hover,.article-card:hover{box-shadow:var(--shadow)}
+.proj-card{border-radius:28px}
+.proj-visual{min-height:360px}
+.proj-body{padding:48px}
+.insights-home{background:linear-gradient(180deg,#EEF2F1 0%,#F6F7F4 100%)}
+.articles-grid{align-items:stretch}
+.article-card{position:relative;min-height:300px;border-radius:22px;border-color:#E0E7E5;overflow:hidden}
+.article-card-topline{display:block;height:5px;background:linear-gradient(90deg,var(--emerald),#83B9A8)}
+.article-body{padding:28px;display:flex;flex-direction:column;flex:1}
+.article-body h3{font-size:19px;line-height:1.75;margin:18px 0 10px}
+.article-body p{font-size:14px;line-height:2;color:var(--muted);margin-bottom:24px}
+.article-more{margin-top:auto;color:var(--emerald-dark);font-weight:800;font-size:14px;display:flex;align-items:center;gap:8px}
+.article-card:hover .article-more{gap:13px}
+.article-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.article-cat{background:var(--emerald-soft);color:var(--emerald-dark);border-radius:99px;padding:5px 12px;font-size:12px;font-weight:800}
+.article-date{font-family:'Inter',sans-serif;font-size:11px;color:var(--muted)}
+.insights-home .wrap:after{content:"";display:block;height:1px;background:linear-gradient(90deg,transparent,#D5E0DC,transparent);margin-top:54px}
+.btn{border-radius:12px}
+.btn-primary{box-shadow:0 9px 22px rgba(20,122,99,.2)}
+a:focus-visible,button:focus-visible{outline-offset:4px}
+.footer{background:linear-gradient(145deg,#0D1D30,#172F47)}
+@media(max-width:860px){
+  .hero{padding-top:132px;padding-bottom:82px}
+  .hero-grid{gap:42px}
+  .hero-visual{max-width:410px}
+  .sec{padding-top:78px;padding-bottom:78px}
+  .proj-body{padding:34px 28px}
+}
+@media(max-width:560px){
+  .wrap{padding-inline:19px}
+  .hero h1{font-size:34px}
+  .hero-lead{font-size:16px}
+  .hero-lead2{font-size:14.5px}
+  .hero-arch{inset:-12px -8px auto auto}
+  .hero-float{top:18px;inset-inline-end:4px}
+  .hero-badge{bottom:12px;inset-inline-start:12px}
+  .article-card{min-height:260px}
+  .article-body{padding:23px}
+}
+
 </style>
 <link rel="canonical" href="https://maahsaelyasi-cloud.github.io/mahsa-portfolio/">
 <meta property="og:type" content="website">
@@ -590,9 +654,9 @@ h1,h2,h3,h4{color:var(--navy);font-weight:800;line-height:1.45}
   </section>
 
   <!-- ===== Articles ===== -->
-  <section class="sec sec-gray" id="articles" hidden>
+  <section class="sec sec-gray insights-home" id="articles">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="sec-num">07 — INSIGHTS</span><h2>یادداشت‌ها و دیدگاه‌ها | Insights &amp; Perspectives</h2><p>مقالات و تحلیل‌های کاربردی من در حوزه مدیریت پروژه چابک، OKR، اجرای استراتژی و بهبود عملکرد.</p></div>
+      <div class="sec-head reveal"><span class="sec-num">07 — INSIGHTS</span><h2>یادداشت‌ها و دیدگاه‌ها | Insights &amp; Perspectives</h2><p>یادداشت‌هایی درباره پیوند استراتژی و اجرا، مدیریت اهداف و تبدیل مفاهیم چابک به رفتارهای واقعی در سازمان.</p></div>
       <div class="filters reveal" id="filters"></div>
       <div class="articles-grid" id="articlesGrid"></div>
     </div>
@@ -683,7 +747,7 @@ h1,h2,h3,h4{color:var(--navy);font-weight:800;line-height:1.45}
         <p id="modalBodyP"></p>
         <div class="keypoints"><h4>نکته‌های کلیدی این یادداشت</h4><ul id="modalPoints"></ul></div>
         <div id="modalTags" style="margin-top:20px"></div>
-        <p style="font-size:12.5px;color:#98A3AF;margin-top:18px">این نما، خلاصه و نکته‌های کلیدی مقاله را نمایش می‌دهد؛ متن کامل یادداشت پس از انتشار در همین بخش منتشر خواهد شد.</p>
+        <p style="font-size:12.5px;color:#98A3AF;margin-top:18px">برای مطالعه نسخه کامل و به‌روز یادداشت‌ها، به <a href="insights/" style="color:var(--emerald-dark);font-weight:700">کتابخانه یادداشت‌ها</a> سر بزنید.</p>
       </div>
     </div>
   </div>
@@ -1111,21 +1175,42 @@ function renderEducation() {
     </div>`).join("");
 }
 
-function renderArticles(filter = "همه") {
-  const list = ARTICLES.filter(a => filter === "همه" || a.cat === filter);
-  $("#articlesGrid").innerHTML = list.map(a => {
-    const i = ARTICLES.indexOf(a);
-    return `<button class="article-card reveal visible" data-article="${i}">
-      <span class="thumb"><img src="${a.img}" alt="${a.title}" loading="lazy"></span>
+function renderArticles() {
+  const publishedArticles = [
+    {
+      cat: "OKR و بهبود مستمر",
+      date: "۱۵ اوت ۲۰۲۶",
+      title: "در ستایش جلسه رترو",
+      excerpt: "چرا بازنگری پایان کوارتر فقط مرور اتفاق‌ها نیست و چطور می‌تواند تجربه‌های تیم را به تصمیم‌های عملی برای دوره بعد تبدیل کند.",
+      url: "post-1.html"
+    },
+    {
+      cat: "OKR و اجرای استراتژی",
+      date: "۲۰ سپتامبر ۲۰۲۶",
+      title: "OKR فقط یه ابزار برای Goal Setting نیست",
+      excerpt: "نگاهی به پیوند OKR و چابکی سازمانی؛ از هم‌راستایی اهداف تا انعطاف‌پذیری تیم‌ها و تمرکز بر نتیجه.",
+      url: "post-2.html"
+    },
+    {
+      cat: "اجرای استراتژی",
+      date: "۲۰ دسامبر ۲۰۲۶",
+      title: "نقش مدیران میانی در اجرای استراتژی با OKR",
+      excerpt: "مدیران میانی چطور بین جهت‌گیری استراتژیک سازمان و واقعیت روزمره تیم‌ها پل می‌زنند؟",
+      url: "middle-managers-okr-strategy-execution.html"
+    }
+  ];
+  const grid = $("#articlesGrid");
+  if (!grid) return;
+  grid.innerHTML = publishedArticles.map(a => `
+    <a class="article-card reveal visible" href="insights/${a.url}">
+      <span class="article-card-topline"></span>
       <span class="article-body">
         <span class="article-meta"><span class="article-cat">${a.cat}</span><span class="article-date">${a.date}</span></span>
         <h3>${a.title}</h3><p>${a.excerpt}</p>
-        <span class="article-more">ادامه مطلب ${ICONS.arrow}</span>
-      </span></button>`;
-  }).join("");
-  $$("#articlesGrid .article-card").forEach(c => c.addEventListener("click", () => openArticle(+c.dataset.article)));
+        <span class="article-more">خواندن یادداشت <span aria-hidden="true">←</span></span>
+      </span>
+    </a>`).join("");
 }
-
 let lastFocusedEl = null;
 function openArticle(i) {
   lastFocusedEl = document.activeElement;
@@ -1181,8 +1266,8 @@ function init() {
   renderProjectsHome();
   renderJourney();
   renderEducation();
-  // Articles stay hidden until verified public links are provided
-  if ($("#articlesGrid") && !$("#articles").hasAttribute("hidden")) renderArticles();
+  // Render published, crawlable article links on the homepage.
+  renderArticles();
   route(); window.addEventListener("hashchange", route);
 
   /* header */
@@ -1190,16 +1275,6 @@ function init() {
   addEventListener("scroll", () => header.classList.toggle("scrolled", scrollY > 10), { passive: true });
   $("#burgerBtn").addEventListener("click", () => { const open = $("#mobileNav").classList.toggle("open"); $("#burgerBtn").setAttribute("aria-expanded", open ? "true" : "false"); });
   $$("#mobileNav a").forEach(a => a.addEventListener("click", () => { $("#mobileNav").classList.remove("open"); $("#burgerBtn").setAttribute("aria-expanded", "false"); }));
-
-  /* article filters (only if section is visible) */
-  if ($("#filters") && !$("#articles").hasAttribute("hidden")) {
-    const cats = ["همه", ...new Set(ARTICLES.map(a => a.cat))];
-    $("#filters").innerHTML = cats.map((c, i) => `<button class="filter-btn ${i === 0 ? "active" : ""}" data-cat="${c}">${c}</button>`).join("");
-    $$("#filters .filter-btn").forEach(b => b.addEventListener("click", () => {
-      $$("#filters .filter-btn").forEach(x => x.classList.remove("active"));
-      b.classList.add("active"); renderArticles(b.dataset.cat);
-    }));
-  }
 
   /* modal */
   if ($("#modalClose")) $("#modalClose").addEventListener("click", closeArticle);
