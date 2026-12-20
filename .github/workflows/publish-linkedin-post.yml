@@ -15,7 +15,7 @@ concurrency:
 jobs:
   publish:
     if: >-
-      contains(github.event.issue.labels.*.name, 'linkedin-post') &&
+      startsWith(github.event.issue.title, '[LinkedIn]') &&
       (github.event.issue.author_association == 'OWNER' ||
        github.event.issue.author_association == 'COLLABORATOR')
     runs-on: ubuntu-latest
