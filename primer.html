@@ -420,6 +420,45 @@ h1,h2,h3,h4{color:var(--navy);font-weight:800;line-height:1.45}
 }
 
 
+
+/* Editorial portfolio system — case study pages */
+:root{--emerald:#176D59;--emerald-dark:#115644;--line:#DDE2DF;--warm:#F8F7F3;--shadow:0 22px 54px rgba(20,40,63,.10)}
+body{background:#FFFEFC;color:#35404A;letter-spacing:-.12px}
+.wrap{max-width:1180px;padding-inline:30px}
+.header{background:rgba(255,254,252,.95);border-bottom:1px solid rgba(20,40,63,.08);backdrop-filter:blur(16px)}
+.header-inner{height:76px}
+.logo-mark{border-radius:10px;box-shadow:none}
+.nav a{font-size:13px;border-radius:7px}
+.btn{border-radius:8px;box-shadow:none!important}
+.btn-primary{background:var(--emerald)}
+.btn-primary:hover{background:#0F5948}
+.cs-hero{padding:150px 0 76px;background:linear-gradient(125deg,#14283F 0%,#1B3B50 70%,#1B705C 150%)}
+.cs-hero::before{border-color:rgba(255,255,255,.13)}
+.back-link{font-size:13px;color:#A9D6C7}
+.cs-hero .pnum{font-size:10px;letter-spacing:2.2px}
+.cs-hero h1{font-size:clamp(30px,4vw,46px);letter-spacing:-.6px;max-width:850px}
+.cs-hero .subtitle{font-size:15px;color:#C0D0D9}
+.cs-meta{gap:8px}
+.cs-meta span{border-radius:6px;padding:7px 12px;font-size:12px}
+.cs-layout{grid-template-columns:230px minmax(0,1fr);gap:54px;padding:58px 0 36px}
+.cs-nav{border-radius:9px;padding:20px;box-shadow:0 8px 24px rgba(20,40,63,.04)}
+.cs-nav h4{font-size:13px}
+.cs-nav a{font-size:12px;border-radius:6px}
+.cs-section{margin-bottom:48px}
+.cs-section>h2{font-size:22px;letter-spacing:-.3px}
+.cs-section>h2::after{background:#E3E7E4}
+.cs-section p,.cs-list li{font-size:14px;line-height:2.1;color:#4D5960}
+.cs-callout{border-radius:8px;background:#F2F4F0;border:1px solid #E1E7E1;padding:24px}
+.impact-item{border-radius:8px;background:#EEF3EF;border-color:#DCE7DF}
+.diag-box{border-radius:9px}
+.lesson{border-radius:8px;box-shadow:none}
+.cs-next{border-radius:9px;background:#172D43;padding:32px}
+.cs-next h3{font-size:19px}
+.footer{background:#101F30}
+@media(max-width:1024px){.cs-layout{grid-template-columns:1fr;gap:26px}.cs-nav{position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.cs-nav h4{grid-column:1/-1}}
+@media(max-width:860px){.wrap{padding-inline:24px}.cs-hero{padding:128px 0 58px}.cs-layout{padding-top:38px}.cs-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wrap{padding-inline:19px}.cs-hero{padding-top:112px}.cs-hero h1{font-size:29px}.cs-meta span{font-size:11px}.cs-nav{grid-template-columns:1fr 1fr;padding:14px}.cs-nav a{font-size:11px;padding:7px}.cs-next{padding:24px}.cs-section>h2{font-size:20px}}
+
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"از آشنایی با Agile تا تبدیل آن به رفتار روزمره","description":"Case Study: رویکرد Primer برای تبدیل مفاهیم Agile به رفتار روزمره تیم‌ها — Transparency، Inspection و Adaptation در عمل. مهسا الیاسی.","author":{"@type":"Person","name":"Mahsa Elyasi","url":"https://maahsaelyasi-cloud.github.io/mahsa-portfolio/"},"mainEntityOfPage":"https://maahsaelyasi-cloud.github.io/mahsa-portfolio/primer.html","inLanguage":"fa"}
@@ -438,6 +477,7 @@ h1,h2,h3,h4{color:var(--navy);font-weight:800;line-height:1.45}
         <a href="index.html#about">درباره من</a>
         <a href="index.html#expertise">تخصص‌ها</a>
         <a href="index.html#projects">پروژه‌ها</a>
+        <a href="insights/">یادداشت‌ها</a>
         <a href="index.html#connect">ارتباط با من</a>
       </nav>
       <a class="btn btn-primary btn-sm header-cta" href="index.html#connect">بیایید گفت‌وگو کنیم</a>
@@ -445,7 +485,7 @@ h1,h2,h3,h4{color:var(--navy);font-weight:800;line-height:1.45}
     </div>
     <nav class="mobile-nav" id="mobileNav">
       <a href="index.html">خانه</a><a href="index.html#about">درباره من</a><a href="index.html#expertise">تخصص‌ها</a>
-      <a href="index.html#projects">پروژه‌ها</a><a href="index.html#connect">ارتباط با من</a>
+      <a href="index.html#projects">پروژه‌ها</a><a href="insights/">یادداشت‌ها</a><a href="index.html#connect">ارتباط با من</a>
     </nav>
   </header>
 
