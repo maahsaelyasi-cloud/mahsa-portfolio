@@ -1,0 +1,45 @@
+name: Publish LinkedIn post to portfolio
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency:
+  group: publish-linkedin-post
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'linkedin-post') &&
+      (github.event.issue.author_association == 'OWNER' ||
+       github.event.issue.author_association == 'COLLABORATOR')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out portfolio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generate article, Insights page and sitemap
+        run: node scripts/publish-linkedin-post.mjs
+        env:
+          GITHUB_EVENT_PATH: ${{ github.event_path }}
+      - name: Commit and push published content
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add insights sitemap.xml
+          if git diff --cached --quiet; then
+            echo "No content changes to publish."
+          else
+            git commit -m "Publish LinkedIn post #${{ github.event.issue.number }}"
+            git push origin HEAD:main
+          fi
