@@ -1,0 +1,70 @@
+name: "انتشار پست لینکدین در پرتفولیو"
+description: "اطلاعات پستی را که قبلاً در لینکدین منتشر کرده‌اید وارد کنید تا به مقاله‌ای مستقل و قابل ایندکس در سایت تبدیل شود."
+title: "[LinkedIn] "
+labels:
+  - linkedin-post
+body:
+  - type: input
+    id: title
+    attributes:
+      label: عنوان پست
+      description: عنوانی کوتاه و دقیق برای صفحه مقاله
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: متن کامل پست
+      description: متن منتشرشده در لینکدین را اینجا قرار بده.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: linkedin_url
+    attributes:
+      label: لینک پست لینکدین
+      placeholder: https://www.linkedin.com/posts/...
+    validations:
+      required: true
+  - type: input
+    id: published_at
+    attributes:
+      label: تاریخ انتشار
+      description: با قالب YYYY-MM-DD وارد کن.
+      placeholder: "2026-12-20"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: توضیح کوتاه برای گوگل
+      description: یک یا دو جمله درباره موضوع مقاله؛ بهتر است حدود 150 تا 160 کاراکتر باشد.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: دسته‌بندی
+      options:
+        - Agile & Primer
+        - OKR & Strategy Execution
+        - Organizational Performance
+        - Project Management
+        - Leadership & Feedback
+        - یادداشت‌ها و تجربه‌ها
+    validations:
+      required: true
+  - type: input
+    id: keywords
+    attributes:
+      label: کلمات کلیدی
+      description: کلمات را با کاما از هم جدا کن.
+    validations:
+      required: false
+  - type: input
+    id: image_url
+    attributes:
+      label: لینک تصویر (اختیاری)
+      description: فقط لینک مستقیم عمومی با https؛ در صورت خالی‌بودن از تصویر پیش‌فرض سایت استفاده می‌شود.
+    validations:
+      required: false
