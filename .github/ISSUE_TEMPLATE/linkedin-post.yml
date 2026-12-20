@@ -14,7 +14,6 @@ body:
     attributes:
       label: متن کامل پست
       description: متن منتشرشده در لینکدین را اینجا قرار بده.
-      render: text
     validations:
       required: true
   - type: input
