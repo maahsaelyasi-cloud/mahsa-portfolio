@@ -19,6 +19,12 @@ function esc(value = "") {
   return String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
 function clean(value = "") { return String(value).replace(/\r/g, "").trim(); }
+function metaDescription(value = "") {
+  const text = clean(value).replace(/\\s+/g, " ");
+  if (text.length <= 160) return text;
+  const shortened = text.slice(0, 157).replace(/\\s+\\S*$/, "").trim();
+  return shortened + "…";
+}
 function paragraphs(value) {
   return clean(value).split(/\n\s*\n/).filter(Boolean)
     .map(p => "<p>" + esc(p).replace(/\n/g, "<br>") + "</p>").join("\n");
@@ -79,15 +85,15 @@ const article = [
 '<html lang="fa" dir="rtl"><head>',
 '<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">',
 '<title>' + esc(title) + ' | مهسا الیاسی</title>',
-'<meta name="description" content="' + esc(description.slice(0,160)) + '">',
+'<meta name="description" content="' + esc(metaDescription(description)) + '">',
 '<link rel="canonical" href="' + canonical + '"><meta name="robots" content="index, follow, max-image-preview:large">',
 '<meta name="author" content="Mahsa Elyasi">',
 '<meta property="og:type" content="article"><meta property="og:locale" content="fa_IR">',
 '<meta property="og:title" content="' + esc(title) + ' | مهسا الیاسی">',
-'<meta property="og:description" content="' + esc(description.slice(0,160)) + '">',
+'<meta property="og:description" content="' + esc(metaDescription(description)) + '">',
 '<meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + esc(image) + '">',
 '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="' + esc(title) + ' | مهسا الیاسی">',
-'<meta name="twitter:description" content="' + esc(description.slice(0,160)) + '"><meta name="twitter:image" content="' + esc(image) + '">',
+'<meta name="twitter:description" content="' + esc(metaDescription(description)) + '"><meta name="twitter:image" content="' + esc(image) + '">',
 '<script type="application/ld+json">' + ld + '</script>',
 '<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">',
 '<style>*{box-sizing:border-box}body{margin:0;background:#FAFAF8;color:#343B43;font:17px/2 Vazirmatn,Tahoma,sans-serif}header{background:#14283F;color:#fff;padding:22px 24px}header a{color:#fff;text-decoration:none}main{max-width:820px;margin:48px auto;padding:0 22px}.meta{color:#16856B;font-size:14px;font-weight:700;margin-bottom:16px}h1{color:#14283F;font-size:clamp(28px,5vw,42px);line-height:1.55;margin:0 0 24px}.hero-image{margin:0 0 28px}.hero-image img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:18px;background:#F0F2F4}.content{background:#fff;border:1px solid #DCE3E9;border-radius:22px;padding:clamp(22px,5vw,48px);box-shadow:0 18px 48px rgba(20,40,63,.07)}.content p{margin:0 0 1.25em}.content p:last-child{margin-bottom:0}.source,.back{display:inline-block;margin-top:28px;color:#0F6B55;font-weight:700;text-decoration:none}footer{text-align:center;color:#6B7683;padding:30px 16px;font-size:14px}</style>',
