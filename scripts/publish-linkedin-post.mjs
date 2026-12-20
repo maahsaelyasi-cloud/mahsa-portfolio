@@ -20,9 +20,9 @@ function esc(value = "") {
 }
 function clean(value = "") { return String(value).replace(/\r/g, "").trim(); }
 function metaDescription(value = "") {
-  const text = clean(value).replace(/\\s+/g, " ");
+  const text = clean(value).replace(/\s+/g, " ");
   if (text.length <= 160) return text;
-  const shortened = text.slice(0, 157).replace(/\\s+\\S*$/, "").trim();
+  const shortened = text.slice(0, 157).replace(/\s+\S*$/, "").trim();
   return shortened + "…";
 }
 function paragraphs(value) {
