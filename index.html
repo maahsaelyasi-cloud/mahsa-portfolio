@@ -548,6 +548,98 @@ a:focus-visible,button:focus-visible{outline:2px solid #176D59;outline-offset:4p
 @media(max-width:860px){.wrap{padding-inline:24px}.hero{min-height:auto;padding:132px 0 82px}.hero-grid{grid-template-columns:1fr;gap:48px}.hero-grid>div:first-child{max-width:720px}.hero-visual{max-width:380px}.hero-badge{inset-inline-start:-12px}.hero-float{inset-inline-end:-10px}.about-grid{grid-template-columns:1fr;gap:30px}.sec{padding:76px 0}}
 @media(max-width:560px){.wrap{padding-inline:19px}.header-inner{height:68px}.logo-mark{width:38px;height:38px}.hero{padding-top:112px;padding-bottom:68px}.hero h1{font-size:34px;letter-spacing:-.9px;line-height:1.55}.hero-lead{font-size:15px}.hero-lead2{font-size:13px}.hero-actions{display:grid;grid-template-columns:1fr 1fr}.hero-actions .btn{justify-content:center;padding:11px 8px;font-size:12px}.trust-strip{align-items:flex-start}.trust-strip .lbl{width:100%}.hero-visual{max-width:320px}.hero-arch{inset:-10px -10px auto auto}.hero-float{top:16px;inset-inline-end:-5px}.hero-badge{bottom:10px;inset-inline-start:-5px}.sec{padding:66px 0}.sec-head{margin-bottom:30px}.sec-head p{font-size:13.5px}.articles-grid{grid-template-columns:1fr}.article-card{min-height:250px}.article-body{padding:21px}.insights-footer{align-items:flex-start;flex-direction:column}.proj-body{padding:28px 22px}.proj-visual{min-height:280px}.connect-panel{padding:30px 20px}.connect-panel h2{font-size:24px}}
 
+
+/* ---------- Final art direction: editorial, human, restrained ---------- */
+:root{
+  --warm:#F4F1EA;
+  --paper:#FBFAF7;
+  --navy:#13283D;
+  --navy-2:#0C1C2C;
+  --emerald:#2C806A;
+  --emerald-dark:#1D604F;
+  --line:#D9DED9;
+  --charcoal:#303B43;
+}
+body{background:var(--paper);color:var(--charcoal)}
+.header{background:rgba(251,250,247,.96);border-bottom:1px solid rgba(19,40,61,.10)}
+.logo-mark{border-radius:50%;width:40px;height:40px;background:var(--navy)}
+.logo-mark::after{width:10px;height:10px}
+.nav a{font-size:12.5px;color:#4D5960}
+.nav a:hover,.nav a.active{background:transparent;color:var(--emerald-dark);text-decoration:underline;text-underline-offset:7px}
+.hero{
+  min-height:650px;padding:154px 0 94px;
+  color:#F7F5EF;
+  background:
+    radial-gradient(ellipse at 12% 18%,rgba(44,128,106,.23),transparent 34%),
+    linear-gradient(118deg,#0D1D2D 0%,#142C42 58%,#1A3B4D 100%);
+}
+.hero::before,.hero-shape{display:none}
+.hero-grid{grid-template-columns:1.04fr .96fr;gap:82px}
+.hero-name{color:#C7D3D0;font-size:16px;letter-spacing:.3px}
+.hero-role{color:#B4C7D0;font-size:11px;letter-spacing:1.1px}
+.eyebrow{color:#8EC7B4;font-size:10px;letter-spacing:2.1px;margin-bottom:24px}
+.eyebrow .dot{background:#83C5AE}
+.hero h1{color:#FBFAF7;font-size:clamp(38px,4.4vw,58px);line-height:1.48;letter-spacing:-1.7px;margin-bottom:20px}
+.hero h1 .hl{color:#8CC8B2}
+.hero-lead{color:#F0F1EC;font-size:16.5px;font-weight:500;line-height:2.05;max-width:570px}
+.hero-lead2{color:#B6C5C9;font-size:14px;line-height:2.1;max-width:550px}
+.hero-actions .btn-primary{background:#2F8A70;color:#fff}
+.hero-actions .btn-primary:hover{background:#3B9A7F}
+.hero-actions .btn-outline{color:#F4F4EF!important;border-color:rgba(255,255,255,.35)!important;background:transparent}
+.hero-actions .btn-outline:hover{background:rgba(255,255,255,.08)}
+.trust-strip .lbl{color:#A8B9BE}
+.chip{background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.18);color:#E0E9E5}
+.hero-visual{max-width:405px}
+.hero-arch{background:#2F806A;opacity:.72;border-radius:48% 48% 8px 8px}
+.hero-arch2{background:#8CC8B2;opacity:.14}
+.hero-photo{border:1px solid rgba(255,255,255,.38);border-radius:3px;box-shadow:0 28px 70px rgba(0,0,0,.25)}
+.hero-photo img{object-position:center 18%}
+.hero-float{background:#F3F0E8;color:#183047;border-radius:3px;box-shadow:0 14px 34px rgba(0,0,0,.18)}
+.hero-float span{color:#657A7D}
+.hero-badge{border-radius:3px;box-shadow:0 14px 34px rgba(0,0,0,.18)}
+.sec{padding:90px 0}
+.sec-head{margin-bottom:40px}
+.sec-num{font-size:10px;letter-spacing:2.4px}
+.sec-head h2{font-size:clamp(27px,3vw,37px);letter-spacing:-.8px}
+.sec-head p{max-width:660px;font-size:14.5px;line-height:2.05}
+.sec-gray{background:#F0F1ED}
+.sec-beige{background:#F1EDE5}
+.exp-card,.proj-card,.ach-card,.tl-card,.article-card,.edu-card{box-shadow:none!important}
+.exp-card{border:0;border-top:2px solid var(--ac,var(--emerald));border-radius:2px;background:#F7F7F3;padding:28px 25px}
+.exp-card::before{display:none}
+.exp-card:hover{transform:translateY(-3px);border-color:var(--ac,var(--emerald))}
+.exp-ico{border-radius:50%;width:46px;height:46px}
+.proj-card{border:0;border-radius:2px;background:#F8F8F4}
+.proj-visual{min-height:320px}
+.proj-body{padding:38px 40px}
+.proj-body h3{font-size:22px}
+.proj-body p{font-size:14px;line-height:2.05}
+.proj-body .btn{border-radius:3px}
+.tl-card{border-radius:2px;border-inline-start:3px solid #D5E1DA}
+.ach-card{border-radius:2px;background:#F8F8F4}
+.philo-card{border-radius:2px}
+.article-card{border-radius:2px;background:#FBFAF7}
+.article-card-topline{height:2px}
+.article-body{padding:25px}
+.article-body h3{font-size:17px}
+.article-more{letter-spacing:.1px}
+.connect-panel{border-radius:3px}
+.form-card{border-radius:3px}
+.footer{background:#0C1C2C}
+@media(max-width:860px){
+  .hero{padding:125px 0 76px}
+  .hero-grid{gap:42px}
+  .hero-visual{max-width:360px}
+}
+@media(max-width:560px){
+  .hero{padding-top:105px;padding-bottom:62px}
+  .hero h1{font-size:33px;letter-spacing:-.7px}
+  .hero-lead{font-size:14.5px}
+  .hero-lead2{font-size:12.8px}
+  .hero-visual{max-width:300px}
+  .hero-actions{grid-template-columns:1fr 1fr}
+}
+
 </style>
 <link rel="canonical" href="https://maahsaelyasi-cloud.github.io/mahsa-portfolio/">
 <meta property="og:type" content="website">
@@ -600,9 +692,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #176D59;outline-offset:4p
         <span class="eyebrow"><span class="dot"></span> STRATEGY · OKR · AGILE DELIVERY</span>
         <p class="hero-name">مهسا الیاسی</p>
         <p class="hero-role ltr" style="text-align:right">Agile Project Manager&nbsp; / &nbsp;OKR &amp; Strategy Execution</p>
-        <h1>استراتژی را به اجرا وصل می‌کنم؛<br><span class="hl">هدف را به نتیجه.</span></h1>
-        <p class="hero-lead">در حوزه مدیریت پروژه چابک و OKR کار می‌کنم؛ با تمرکز بر تبدیل اولویت‌های سازمان به مسیر اجرایی روشن، پیگیری معنادار عملکرد و یادگیری مستمر تیم‌ها.</p>
-        <p class="hero-lead2">تجربه من در تحلیل سیستم، مدیریت محصول، اسکرام و اجرای استراتژی شکل گرفته؛ ترکیبی که کمک می‌کند مسئله را فراتر از ابزارها و چارچوب‌ها ببینم.</p>
+        <h1>استراتژی وقتی ارزش داره<br><span class="hl">که به کار روزمره برسه.</span></h1>
+        <p class="hero-lead">بخش مهمی از کار من اینه که کمک کنم هدف‌های سازمان فقط روی کاغذ نمونن؛ به اولویت‌های روشن، تصمیم‌های روزمره و نتیجه‌هایی تبدیل بشن که بشه درباره‌شون حرف زد.</p>
+        <p class="hero-lead2">مسیر حرفه‌ایم از تحلیل سیستم و مدیریت محصول شروع شد و با اسکرام، مدیریت پروژه چابک و کار با OKR ادامه پیدا کرد. برای همین، هم به ساختارها توجه می‌کنم و هم به آدم‌هایی که قراره اون‌ها رو اجرا کنن.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#projects">دیدن پروژه‌ها و تجربه‌ها
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></a>
