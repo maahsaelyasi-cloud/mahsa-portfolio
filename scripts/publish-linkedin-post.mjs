@@ -128,9 +128,9 @@ const existing = new Set(Array.from(sitemap.matchAll(new RegExp("<loc>(.*?)</loc
 const newUrls = [SITE + "/insights/", ...posts.map(p => SITE + "/insights/" + p.slug + ".html")]
   .filter(url => !existing.has(url));
 if (newUrls.length) {
-  const additions = newUrls.map(url => "  <url>\\n    <loc>" + url + "</loc>\\n    <lastmod>" +
-    new Date().toISOString().slice(0,10) + "</lastmod>\\n  </url>").join("\\n");
-  sitemap = sitemap.replace("</urlset>", additions + "\\n</urlset>");
+  const additions = newUrls.map(url => "  <url>\n    <loc>" + url + "</loc>\n    <lastmod>" +
+    new Date().toISOString().slice(0,10) + "</lastmod>\n  </url>").join("\n");
+  sitemap = sitemap.replace("</urlset>", additions + "\n</urlset>");
   fs.writeFileSync(sitemapPath, sitemap);
 }
 console.log("Published " + canonical + "; total articles: " + posts.length);
