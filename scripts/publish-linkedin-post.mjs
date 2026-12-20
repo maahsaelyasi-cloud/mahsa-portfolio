@@ -123,10 +123,14 @@ const listing = [
 fs.writeFileSync(path.join(insightsDir,"index.html"), listing);
 
 const sitemapPath = path.join(ROOT,"sitemap.xml");
-const sitemap = fs.readFileSync(sitemapPath,"utf8");
-const urls = new Set(Array.from(sitemap.matchAll(new RegExp("<loc>(.*?)</loc>","g")), m => m[1]));
-urls.add(SITE + "/insights/");
-for (const p of posts) urls.add(SITE + "/insights/" + p.slug + ".html");
-const entries = Array.from(urls).map(url => "  <url><loc>" + url + "</loc></url>").join("\n");
-fs.writeFileSync(sitemapPath, '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + '\n</urlset>\n');
+let sitemap = fs.readFileSync(sitemapPath,"utf8");
+const existing = new Set(Array.from(sitemap.matchAll(new RegExp("<loc>(.*?)</loc>","g")), m => m[1]));
+const newUrls = [SITE + "/insights/", ...posts.map(p => SITE + "/insights/" + p.slug + ".html")]
+  .filter(url => !existing.has(url));
+if (newUrls.length) {
+  const additions = newUrls.map(url => "  <url>\\n    <loc>" + url + "</loc>\\n    <lastmod>" +
+    new Date().toISOString().slice(0,10) + "</lastmod>\\n  </url>").join("\\n");
+  sitemap = sitemap.replace("</urlset>", additions + "\\n</urlset>");
+  fs.writeFileSync(sitemapPath, sitemap);
+}
 console.log("Published " + canonical + "; total articles: " + posts.length);
