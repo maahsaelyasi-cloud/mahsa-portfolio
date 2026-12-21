@@ -855,8 +855,21 @@ img,svg{max-width:100%}
   <!-- ===== Projects ===== -->
   <section class="sec" id="projects">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="sec-num">03 — CASE STUDIES</span><h2>پروژه‌های منتخب</h2><p>نمونه‌هایی از کار در حوزه تحول چابک، مدیریت OKR و بهبود عملکرد — با نگاهی کیفی و شفاف به نقش و اثر هر پروژه.</p></div>
-      <div class="proj-list" id="projectsList"></div>
+      <div class="sec-head reveal"><span class="sec-num">03 — CASE STUDIES</span><h2>پروژه‌های منتخب</h2><p>سه نمونه از تجربه‌های اجرایی من در تحول چابک، هم‌راستاسازی OKR و بهبود عملکرد. در هر مطالعه موردی، مسئله، نقش من، رویکرد اجرایی و درس‌آموخته‌ها را جداگانه توضیح داده‌ام.</p></div>
+      <div class="proj-list" id="projectsList">
+        <article class="proj-card reveal visible">
+          <div class="proj-visual"><span class="pnum">01</span><div class="diag-pillars"><div class="pillar"><span class="letter">T</span><b>Transparency</b><span class="en">شفافیت</span></div><div class="pillar"><span class="letter">I</span><b>Inspection</b><span class="en">بازنگری</span></div><div class="pillar"><span class="letter">A</span><b>Adaptation</b><span class="en">سازگاری</span></div></div></div>
+          <div class="proj-body"><span class="proj-kicker">AGILE TRANSFORMATION &amp; ADOPTION</span><h3>از آشنایی با Agile تا تبدیل آن به رفتار روزمره</h3><p>طراحی و پیشبرد رویکرد اختصاصی Primer برای نزدیک‌کردن مفاهیم چابک به تجربه واقعی تیم‌ها؛ با تمرکز بر یادگیری مستمر، شفافیت و بازنگری رفتارها.</p><a class="btn btn-primary" href="primer.html">مشاهده مطالعه موردی Primer</a></div>
+        </article>
+        <article class="proj-card rev reveal visible">
+          <div class="proj-visual beige"><span class="pnum">02</span><div class="diag-layers"><div class="layer"><b>Organizational Objectives</b><span>جهت‌گیری سازمان</span></div><div class="layer-arrow">↓</div><div class="layer"><b>Team Objectives</b><span>هدف‌های تیمی</span></div><div class="layer-arrow">↓</div><div class="layer hi"><b>Key Results</b><span>نتایج قابل ارزیابی</span></div><div class="layer-arrow">↓</div><div class="layer"><b>Initiatives &amp; Review</b><span>اقدام و بازبینی</span></div></div></div>
+          <div class="proj-body"><span class="proj-kicker">OKR MANAGEMENT &amp; STRATEGY ALIGNMENT</span><h3>اتصال اهداف سازمانی به عملکرد تیم‌ها</h3><p>مشارکت در طراحی و مدیریت فرایند OKR؛ از تعریف نتایج کلیدی قابل پیگیری تا پایش پیشرفت، بررسی وابستگی‌ها و گفت‌وگوهای عملکردی با Oboard.</p><a class="btn btn-primary" href="okr.html">مشاهده مطالعه موردی OKR</a></div>
+        </article>
+        <article class="proj-card reveal visible">
+          <div class="proj-visual beige"><span class="pnum">03</span><div class="flow-steps"><div class="flow-step"><b>Performance Data</b><span>داده‌های عملکرد</span></div><div class="flow-arrow">↓</div><div class="flow-step"><b>Analysis</b><span>تحلیل روندها</span></div><div class="flow-arrow">↓</div><div class="flow-step hi"><b>Improvement Actions</b><span>اقدام اصلاحی</span></div><div class="flow-arrow">↓</div><div class="flow-step"><b>Reassessment</b><span>پایش مجدد</span></div></div></div>
+          <div class="proj-body"><span class="proj-kicker">PERFORMANCE MANAGEMENT &amp; VALUE STREAM</span><h3>از پایش عملکرد تا بهبود مستمر خدمات</h3><p>تحلیل شاخص‌ها و روندهای عملکرد، شناسایی گلوگاه‌ها و استفاده از داده‌ها برای اولویت‌بندی اقدامات اصلاحی در فرایندهای خدماتی.</p><a class="btn btn-primary" href="performance.html">مشاهده مطالعه موردی عملکرد</a></div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -910,7 +923,7 @@ img,svg{max-width:100%}
   <!-- ===== Education ===== -->
   <section class="sec" id="education">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="sec-num">08 — LEARNING</span><h2>یادگیری و توسعه حرفه‌ای</h2><p>سوابق تحصیلی تأییدشده؛ پایهٔ تحلیلی و سیستمی برای کار در حوزه مدیریت عملکرد، OKR و بهبود سازمانی.</p></div>
+      <div class="sec-head reveal"><span class="sec-num">08 — EDUCATION &amp; DEVELOPMENT</span><h2>تحصیلات و توسعه حرفه‌ای</h2><p>پایه دانشگاهی در کنار یادگیری مستمر؛ دو بخش متفاوت که هرکدام بخشی از مسیر فکری و حرفه‌ای من را شکل داده‌اند.</p></div>
       <div class="edu-grid" id="eduGrid"></div>
     </div>
   </section>
@@ -1058,10 +1071,18 @@ const JOURNEY = [
 const EDUCATION = [
   {
     title: "تحصیلات دانشگاهی",
-    desc: "مسیر تحصیلی من ترکیبی از مهندسی برق و مهندسی صنایع است؛ پایه‌ای که نگاه سیستمی، تحلیلی و فرایندی به مسائل سازمانی را شکل داده است.",
+    desc: "ترکیب مهندسی برق و مهندسی صنایع، پایه نگاه سیستمی و تحلیلی من به مسائل فنی، فرایندی و سازمانی است.",
     slots: [
       { head: "کارشناسی ارشد — مهندسی صنایع", text: "تمرکز بر تحلیل سیستم‌ها، بهبود فرایند و تصمیم‌گیری مبتنی بر داده در محیط‌های سازمانی." },
       { head: "کارشناسی — مهندسی برق", text: "پایه فنی و تحلیلی برای درک سیستم‌های پیچیده و ساختارهای فنی–عملیاتی." }
+    ]
+  },
+  {
+    title: "توسعه حرفه‌ای مستمر",
+    desc: "یادگیری را بخشی از کار حرفه‌ای می‌دانم؛ به‌ویژه در نقطه اتصال رهبری، فناوری و شیوه‌های مؤثر اجرای استراتژی.",
+    slots: [
+      { head: "AI Leadership — OpenAI Academy", text: "در حال گذراندن دوره و بررسی کاربردهای هوش مصنوعی در رهبری و تصمیم‌گیری سازمانی." },
+      { head: "حوزه‌های تمرکز", text: "توسعه و به‌کارگیری دانش در Agile، مدیریت OKR، اجرای استراتژی و بهبود عملکرد." }
     ]
   }
 ];
