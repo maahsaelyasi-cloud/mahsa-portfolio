@@ -299,6 +299,16 @@ h1,h2,h3,h4{color:var(--navy);font-weight:800;line-height:1.45}
 .edu-slot.light span{color:var(--muted)}
 .badge-soon{font-size:11.5px;font-weight:700;background:var(--brass);color:#fff;border-radius:99px;padding:3px 12px;display:inline-block;margin-bottom:14px}
 
+/* ---------- Certifications ---------- */
+.cert-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cert-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
+.cert-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm);border-color:#B8DCCF}
+.cert-card h3{font-size:16px;line-height:1.65;margin-bottom:12px}
+.cert-card p{font-size:13px;color:var(--muted);line-height:1.7;margin-top:auto}
+.cert-card .cert-mark{width:34px;height:4px;border-radius:99px;background:var(--emerald);margin-bottom:16px}
+@media(max-width:900px){.cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cert-grid{grid-template-columns:1fr}.cert-card{min-height:unset}}
+
 /* ---------- Connect ---------- */
 .connect-panel{background:linear-gradient(150deg,var(--navy-2),var(--petrol));border-radius:30px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:48px;color:#fff;position:relative;overflow:hidden}
 .connect-panel::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(22,133,107,.35),transparent 65%);top:-150px;inset-inline-end:-100px}
@@ -733,6 +743,7 @@ img,svg{max-width:100%}
         <a href="#projects">پروژه‌ها</a>
         <a href="#journey">مسیر حرفه‌ای</a>
         <a href="insights/">یادداشت‌ها</a>
+        <a href="#certifications">گواهی‌ها</a>
         <a href="#connect">ارتباط با من</a>
       </nav>
       <a class="btn btn-primary btn-sm header-cta" href="#connect">بیایید گفت‌وگو کنیم</a>
@@ -741,7 +752,7 @@ img,svg{max-width:100%}
     <nav class="mobile-nav" id="mobileNav">
       <a href="#home">خانه</a><a href="#about">درباره من</a><a href="#expertise">تخصص‌ها</a>
       <a href="#projects">پروژه‌ها</a><a href="#journey">مسیر حرفه‌ای</a>
-      <a href="insights/">یادداشت‌ها</a><a href="#connect">ارتباط با من</a>
+      <a href="insights/">یادداشت‌ها</a><a href="#certifications">گواهی‌ها</a><a href="#connect">ارتباط با من</a>
     </nav>
   </header>
 
@@ -928,12 +939,35 @@ img,svg{max-width:100%}
     </div>
   </section>
 
+  <!-- ===== Certifications ===== -->
+  <section class="sec sec-beige" id="certifications">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">09 — CERTIFICATIONS &amp; PROFESSIONAL DEVELOPMENT</span>
+        <h2>گواهی‌نامه‌ها و توسعه حرفه‌ای</h2>
+        <p>بخشی از مسیر یادگیری من در مدیریت محصول، OKR، مدیریت خدمات فناوری اطلاعات و چارچوب‌های چابک.</p>
+      </div>
+      <div class="cert-grid">
+        <article class="cert-card reveal"><span class="cert-mark"></span><h3>OKR</h3><p>ProductPlan.ir</p></article>
+        <article class="cert-card reveal"><span class="cert-mark"></span><h3>Building KPIs for Data-Driven Strategy</h3><p>LinkedIn Learning Community</p></article>
+        <article class="cert-card reveal"><span class="cert-mark"></span><h3>Learning ITIL®</h3><p>LinkedIn Learning Community</p></article>
+        <article class="cert-card reveal"><span class="cert-mark"></span><h3>ITIL® 4</h3><p>Simplilearn</p></article>
+        <article class="cert-card reveal"><span class="cert-mark"></span><h3>دوره مبانی ITIL® 4</h3><p>مکتب‌خونه</p></article>
+        <article class="cert-card reveal"><span class="cert-mark"></span><h3>Scrum Foundation</h3><p>Iran Scrum Institute</p></article>
+        <article class="cert-card reveal"><span class="cert-mark"></span><h3>Product Management</h3><p>Bozhan School</p></article>
+        <article class="cert-card reveal"><span class="cert-mark"></span><h3>Goal Setting: Objectives and Key Results (OKRs)</h3><p>LinkedIn Learning Community</p></article>
+        <article class="cert-card reveal"><span class="cert-mark"></span><h3>Program Management for IT Professionals</h3><p>LinkedIn Learning Community</p></article>
+        <article class="cert-card reveal"><span class="cert-mark"></span><h3>Artificial Intelligence Product Management</h3><p>فرادرس (FaraDars)</p></article>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== Connect ===== -->
   <section class="sec" id="connect" style="padding-top:20px">
     <div class="wrap">
       <div class="connect-panel reveal">
         <div>
-          <span class="sec-num" style="color:#4CC3A6">09 — LET'S CONNECT</span>
+          <span class="sec-num" style="color:#4CC3A6">10 — LET'S CONNECT</span>
           <h2>بیایید درباره ایده‌ها و فرصت‌های همکاری صحبت کنیم.</h2>
           <p>اگر در حوزه اجرای استراتژی، مدیریت عملکرد، OKR یا بهبود فرایندهای سازمانی فعالیت می‌کنید، خوشحال می‌شم با شما ارتباط داشته باشم و درباره تجربه‌ها و فرصت‌های همکاری گفت‌وگو کنیم.</p>
           <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:28px">
