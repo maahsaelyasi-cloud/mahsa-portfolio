@@ -31,8 +31,13 @@ function paragraphs(value) {
 }
 function safeImage(value) {
   if (!value) return SITE + "/mahsa-photo.png";
-  try { const u = new URL(value); return u.protocol === "https:" ? u.href : SITE + "/mahsa-photo.png"; }
-  catch { return SITE + "/mahsa-photo.png"; }
+  try {
+    const u = new URL(value);
+    if (u.protocol !== "https:") return SITE + "/mahsa-photo.png";
+    // LinkedIn CDN image URLs can be signed and expire; keep generated pages stable.
+    if (u.hostname === "media.licdn.com" && (u.searchParams.has("e") || u.searchParams.has("t"))) return SITE + "/mahsa-photo.png";
+    return u.href;
+  } catch { return SITE + "/mahsa-photo.png"; }
 }
 function validDate(value) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) throw new Error("تاریخ باید با قالب YYYY-MM-DD باشد.");
