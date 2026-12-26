@@ -252,3 +252,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
  .insights-page .intro{font-size:13px;margin-bottom:30px}
  .insights-page h1{font-size:31px}
 }
+
+
+/* Mobile refinement — compact the first screen without hiding content */
+@media(max-width:560px){
+  .hero{padding-top:88px;padding-bottom:38px}
+  .hero-grid{gap:26px}
+  .eyebrow{margin-bottom:18px;letter-spacing:1.8px}
+  .hero-role{margin-bottom:17px}
+  .hero h1{line-height:1.44;margin-bottom:16px}
+  .hero-lead{line-height:1.88;margin-bottom:10px}
+  .hero-lead2{line-height:1.88;margin-bottom:21px}
+  .hero-actions{margin-bottom:20px;gap:8px}
+  .trust-strip{gap:7px}
+  .chip{font-size:9.5px;padding:5px 9px}
+  .hero-visual{width:min(84%,280px)}
+  .hero-float{top:22px;inset-inline-end:-9px}
+  .hero-badge{bottom:16px;inset-inline-start:-9px}
+}
