@@ -249,6 +249,40 @@ h1,h2,h3,h4{color:var(--navy);font-weight:800;line-height:1.45}
 .philo-quote::before{content:"";display:block;width:64px;height:4px;border-radius:4px;background:var(--emerald);margin:0 auto 26px}
 .philo-quote .qm{color:var(--emerald);font-size:1.3em}
 
+/* ---------- Agile in practice visual ---------- */
+.agile-shift{position:relative;z-index:1;margin:42px 0 8px;padding:26px;border:1px solid rgba(255,255,255,.15);border-radius:24px;background:rgba(255,255,255,.045)}
+.agile-shift-head{text-align:center;max-width:760px;margin:0 auto 24px}
+.agile-shift-head .eyebrow{display:inline-block;color:#63D2B3;font-size:12px;font-weight:800;letter-spacing:.08em;margin-bottom:8px}
+.agile-shift-head h3{color:#fff;font-size:clamp(20px,2.4vw,27px);margin-bottom:8px}
+.agile-shift-head p{color:#C3D2E0;font-size:14px;line-height:1.9}
+.agile-shift-grid{display:grid;grid-template-columns:1fr 72px 1fr;gap:14px;align-items:stretch}
+.agile-state{border-radius:18px;padding:22px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);min-width:0}
+.agile-state.good{background:linear-gradient(145deg,rgba(22,133,107,.2),rgba(255,255,255,.055));border-color:rgba(76,195,166,.4)}
+.agile-state-label{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.agile-state-mark{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:rgba(255,255,255,.1);font-size:17px}
+.agile-state.good .agile-state-mark{background:rgba(76,195,166,.17);color:#72E0C1}
+.agile-state h4{font-size:17px;color:#fff}
+.agile-state p{font-size:13px;color:#C3D2E0;line-height:1.8;margin-bottom:16px}
+.agile-signals{display:flex;flex-wrap:wrap;gap:8px}
+.agile-signals span{font-size:12px;line-height:1.5;padding:7px 10px;border-radius:9px;background:rgba(5,15,27,.24);border:1px solid rgba(255,255,255,.1);color:#D8E3EC}
+.agile-state.good .agile-signals span{background:rgba(76,195,166,.1);border-color:rgba(76,195,166,.2);color:#E0FFF5}
+.agile-transition{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#63D2B3;text-align:center}
+.agile-transition .arrow{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(99,210,179,.45);background:rgba(99,210,179,.1);font-size:25px}
+.agile-transition small{font-size:11px;line-height:1.6;color:#A9BED2}
+.agile-outcomes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.agile-outcome{padding:13px 10px;border-radius:12px;text-align:center;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);color:#E5F4F0;font-size:12px;line-height:1.7}
+.agile-outcome b{display:block;color:#70D9B9;font-size:13px;margin-bottom:2px}
+@media(max-width:700px){
+ .agile-shift{padding:18px 14px;margin:30px 0 4px}
+ .agile-shift-grid{grid-template-columns:1fr;gap:10px}
+ .agile-transition{flex-direction:row;padding:3px 0}
+ .agile-transition .arrow{width:36px;height:36px;font-size:20px;transform:rotate(90deg)}
+ .agile-transition small{max-width:190px;text-align:right}
+ .agile-state{padding:18px}
+ .agile-outcomes{grid-template-columns:repeat(2,1fr)}
+}
+
+
 /* ---------- Achievements ---------- */
 .ach-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 .ach-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;gap:18px;transition:.3s}
@@ -897,6 +931,32 @@ img,svg{max-width:100%}
         <div class="philo-card reveal"><span class="no">02</span><h3>چابک رفتار کن</h3><span class="en">Behave Agile</span><p>چابکی فقط اجرای یک چارچوب نیست؛ توانایی یادگیری، سازگاری و پاسخ مؤثر به تغییرات است.</p></div>
         <div class="philo-card reveal"><span class="no">03</span><h3>بر ارزش تمرکز کن</h3><span class="en">Focus on Value</span><p>فعالیت‌ها زمانی ارزشمند هستند که به نتایج معنادار برای سازمان، تیم و مشتری منجر شوند.</p></div>
         <div class="philo-card reveal"><span class="no">04</span><h3>به‌طور مستمر بهبود بده</h3><span class="en">Improve Continuously</span><p>بهبود یک فعالیت مقطعی نیست؛ فرایندی مستمر از مشاهده، بازخورد، یادگیری و اصلاح است.</p></div>
+      </div>
+      <div class="agile-shift reveal" aria-label="تفاوت چابکی نمایشی با چابکی در عمل">
+        <div class="agile-shift-head">
+          <span class="eyebrow">FROM CEREMONIES TO EVERYDAY BEHAVIOUR</span>
+          <h3>Agile فقط برگزاری مراسم نیست.</h3>
+          <p>چابکی زمانی معنا پیدا می‌کند که در شیوه تصمیم‌گیری، همکاری و پیشبرد کارها دیده شود؛ نه فقط در تقویم جلسات.</p>
+        </div>
+        <div class="agile-shift-grid">
+          <article class="agile-state">
+            <div class="agile-state-label"><span class="agile-state-mark" aria-hidden="true">↻</span><h4>Agile در ظاهر</h4></div>
+            <p>چارچوب‌ها اجرا می‌شوند، اما شیوه کار هنوز تغییر نکرده است.</p>
+            <div class="agile-signals"><span>جلسات متعدد</span><span>اولویت‌های متغیر</span><span>کارهای نیمه‌تمام</span><span>وابستگی به مدیر</span></div>
+          </article>
+          <div class="agile-transition" aria-hidden="true"><span class="arrow">←</span><small>تغییر در رفتار و سازوکار کار</small></div>
+          <article class="agile-state good">
+            <div class="agile-state-label"><span class="agile-state-mark" aria-hidden="true">✓</span><h4>Agile در عمل</h4></div>
+            <p>تیم و مدیران، مسئولیت اجرای بهتر کار را با هم می‌سازند.</p>
+            <div class="agile-signals"><span>شفافیت کار</span><span>تصمیم‌گیری مشارکتی</span><span>مسئولیت‌پذیری</span><span>بهبود مستمر</span></div>
+          </article>
+        </div>
+        <div class="agile-outcomes" aria-label="نتایج مورد انتظار">
+          <div class="agile-outcome"><b>هم‌راستایی</b>اهداف و اولویت‌های روشن</div>
+          <div class="agile-outcome"><b>خودگردانی</b>تصمیم‌گیری نزدیک به کار</div>
+          <div class="agile-outcome"><b>جریان بهتر</b>کاهش وقفه و دوباره‌کاری</div>
+          <div class="agile-outcome"><b>یادگیری</b>بازخورد و اصلاح مستمر</div>
+        </div>
       </div>
       <blockquote class="philo-quote reveal"><span class="qm">«</span>همه‌چیز که اندازه‌گیری می‌شه، الزاماً ارزش اندازه‌گیری نداره؛ مهم اینه که بدونیم چه چیزی واقعاً به تصمیم بهتر کمک می‌کنه.<span class="qm">»</span></blockquote>
     </div>
