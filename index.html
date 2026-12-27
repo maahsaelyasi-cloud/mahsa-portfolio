@@ -1471,39 +1471,22 @@ function renderEducation() {
 
 function renderArticles() {
   const publishedArticles = [
-    {
-      cat: "OKR و بهبود مستمر",
-      date: "۱۵ اوت ۲۰۲۶",
-      title: "در ستایش جلسه رترو",
-      excerpt: "چرا بازنگری پایان کوارتر فقط مرور اتفاق‌ها نیست و چطور می‌تواند تجربه‌های تیم را به تصمیم‌های عملی برای دوره بعد تبدیل کند.",
-      url: "post-1.html"
-    },
-    {
-      cat: "OKR و اجرای استراتژی",
-      date: "۲۰ سپتامبر ۲۰۲۶",
-      title: "OKR فقط یه ابزار برای Goal Setting نیست",
-      excerpt: "نگاهی به پیوند OKR و چابکی سازمانی؛ از هم‌راستایی اهداف تا انعطاف‌پذیری تیم‌ها و تمرکز بر نتیجه.",
-      url: "post-2.html"
-    },
-    {
-      cat: "اجرای استراتژی",
-      date: "۲۰ دسامبر ۲۰۲۶",
-      title: "نقش مدیران میانی در اجرای استراتژی با OKR",
-      excerpt: "مدیران میانی چطور بین جهت‌گیری استراتژیک سازمان و واقعیت روزمره تیم‌ها پل می‌زنند؟",
-      url: "middle-managers-okr-strategy-execution.html"
-    }
+    { cat: "مدیریت عملکرد و KPI", date: "۲۷ دسامبر ۲۰۲۶", title: "KPI چیست و چطور از اندازه‌گیری به بهبود عملکرد برسیم؟", excerpt: "از تعریف شاخص و تحلیل انحراف تا گفت‌وگو درباره علت‌ها و انتخاب اقدام اصلاحی.", url: "kpi-from-measurement-to-improvement.html" },
+    { cat: "KPI و OKR", date: "۲۷ دسامبر ۲۰۲۶", title: "تفاوت KPI و OKR چیست و چطور در کنار هم به کار می‌آیند؟", excerpt: "تفاوت پایش عملکرد با هدف‌گذاری برای تغییر؛ و اینکه هرکدام چه نقشی در اجرای استراتژی دارند.", url: "kpi-vs-okr.html" },
+    { cat: "Agile و تحول سازمانی", date: "۲۷ دسامبر ۲۰۲۶", title: "آیا سازمان شما واقعاً برای Agile آماده است؟", excerpt: "نشانه‌های آمادگی برای تحول چابک؛ از حمایت مدیران و اختیار تیم تا شفافیت و یادگیری.", url: "is-your-organization-ready-for-agile.html" },
+    { cat: "OKR و اجرای استراتژی", date: "۲۷ دسامبر ۲۰۲۶", title: "OKR چیست و چطور هدف‌گذاری را به اجرای استراتژی وصل می‌کند؟", excerpt: "از تعریف Objective و Key Result تا هم‌راستایی تیم‌ها، Check-in و یادگیری در طول دوره.", url: "okr-from-goals-to-execution.html" },
+    { cat: "OKR و اجرای استراتژی", date: "۲۰ دسامبر ۲۰۲۶", title: "نقش مدیران میانی در اجرای استراتژی با OKR", excerpt: "مدیران میانی چطور بین جهت‌گیری استراتژیک سازمان و واقعیت روزمره تیم‌ها پل می‌زنند؟", url: "middle-managers-okr-strategy-execution.html" },
+    { cat: "Agile و Primer", date: "۲۷ دسامبر ۲۰۲۶", title: "همه شرکت‌ها به Agile نیاز ندارن؛ بعضی‌ها فقط دنبال یه اسم قشنگ برای بی‌نظمی‌شون هستن!", excerpt: "روایتی از شکست تحول چابک وقتی رفتار مدیریتی و شیوه تصمیم‌گیری با اصول Agile همراه نمی‌شود.", url: "post-3.html" }
   ];
   const grid = $("#articlesGrid");
   if (!grid) return;
-  grid.innerHTML = publishedArticles.map(a => `
-    <a class="article-card reveal visible" href="insights/${a.url}">
-      <span class="article-card-topline"></span>
-      <span class="article-body">
-        <span class="article-meta"><span class="article-cat">${a.cat}</span><span class="article-date">${a.date}</span></span>
-        <h3>${a.title}</h3><p>${a.excerpt}</p>
-        <span class="article-more">خواندن یادداشت <span aria-hidden="true">←</span></span>
-      </span>
-    </a>`).join("");
+  grid.innerHTML = publishedArticles.map(a =>
+    '<a class="article-card reveal visible" href="insights/' + a.url + '">' +
+      '<span class="article-card-topline"></span><span class="article-body">' +
+      '<span class="article-meta"><span class="article-cat">' + a.cat + '</span><span class="article-date">' + a.date + '</span></span>' +
+      '<h3>' + a.title + '</h3><p>' + a.excerpt + '</p>' +
+      '<span class="article-more">خواندن یادداشت <span aria-hidden="true">←</span></span></span></a>'
+  ).join("");
 }
 let lastFocusedEl = null;
 function openArticle(i) {
