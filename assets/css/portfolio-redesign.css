@@ -307,3 +307,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   .nav a{font-size:11px;padding-inline:7px}
   .header-inner{gap:16px}
 }
+
+
+/* Portfolio illustrations — responsive, accessible, and lightweight */
+.work-model-visual{margin-top:20px;max-width:460px}
+.work-model-visual img,.agile-shift-visual img{display:block;width:100%;height:auto;object-fit:contain}
+.work-model-visual img{border:1px solid #DCE4DD;background:#FBFAF7}
+.work-model-visual figcaption,.agile-shift-visual figcaption{font-size:10px;line-height:1.8;color:#738078;margin-top:8px}
+.agile-shift-visual{max-width:900px;margin:0 auto 22px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.96)}
+.agile-shift-visual img{aspect-ratio:16/9}
+.agile-shift-visual figcaption{color:#AFC4C8;padding:0 12px 8px;text-align:center}
+@media(max-width:860px){
+ .work-model-visual{max-width:520px;margin:18px auto 0}
+ .agile-shift-visual{margin-bottom:18px}
+}
+@media(max-width:560px){
+ .work-model-visual figcaption,.agile-shift-visual figcaption{font-size:9px}
+ .agile-shift-visual{margin-inline:-2px}
+}
