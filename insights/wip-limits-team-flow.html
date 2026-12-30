@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محدودیت WIP چیست؟ چطور کار نیمه‌تمام را کم کنیم؟ | مهسا الیاسی</title>
+<meta name="description" content="محدودیت WIP یا کارهای در جریان چیست و چطور به تیم کمک می‌کند چندوظیفگی، صف کارهای نیمه‌تمام و زمان انتظار را کاهش دهد؟ راهنمای عملی با مثال.">
+<link rel="canonical" href="https://maahsaelyasi-cloud.github.io/mahsa-portfolio/insights/wip-limits-team-flow.html">
+<meta name="robots" content="index,follow,max-image-preview:large"><meta name="author" content="Mahsa Elyasi">
+<meta property="og:type" content="article"><meta property="og:locale" content="fa_IR"><meta property="og:site_name" content="Mahsa Elyasi | مهسا الیاسی">
+<meta property="og:title" content="محدودیت WIP چیست؟ چطور کار نیمه‌تمام را کم کنیم؟">
+<meta property="og:description" content="چرا شروع کار بیشتر همیشه به معنی تحویل بیشتر نیست؟ راهنمای تنظیم و استفاده از محدودیت کارهای در جریان.">
+<meta property="og:url" content="https://maahsaelyasi-cloud.github.io/mahsa-portfolio/insights/wip-limits-team-flow.html">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="محدودیت WIP چیست؟ راهنمای عملی برای تیم‌ها"><meta name="twitter:description" content="از چندوظیفگی و کار نیمه‌تمام تا جریان روان‌تر تحویل؛ با مثال و چک‌لیست اجرایی.">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafaf8;color:#343b43;font:17px/2 Vazirmatn,Tahoma,sans-serif}header{background:#14283f;color:#fff;padding:20px 24px}header a{color:#fff;text-decoration:none}main{max-width:820px;margin:48px auto;padding:0 22px}h1,h2,h3{color:#14283f;line-height:1.6}h1{font-size:clamp(29px,5vw,43px);margin:14px 0 20px}h2{font-size:26px;margin-top:42px}h3{font-size:20px;margin-top:28px}.eyebrow,.meta{color:#16856b;font-weight:700;font-size:14px}.lead{font-size:19px;color:#536170}.panel{background:#fff;border:1px solid #dce3e9;border-radius:16px;padding:20px 24px;margin:26px 0}.panel ul{margin-bottom:0}.back-to-insights{margin:0 0 22px;font-size:14px;font-weight:700}.back-to-insights a,a{color:#08765e;text-decoration:none;text-underline-offset:3px}.back-to-insights a:hover,a:hover{text-decoration:underline}li{margin:8px 0}.note{border-right:4px solid #4f9b78;padding:12px 18px;background:#f0f5f1;margin:24px 0}.meta-row{display:flex;flex-wrap:wrap;gap:12px 22px;color:#6b7683;font-size:13px;margin:16px 0 24px}.related{background:#f1eee8;border-radius:16px;padding:20px 24px;margin:34px 0}.related ul{margin-bottom:0}.sources li{overflow-wrap:anywhere}footer{text-align:center;color:#687482;padding:36px 12px;font-size:14px}@media(max-width:600px){main{margin:30px auto}h2{font-size:23px}.lead{font-size:17px}.panel{padding:16px}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"محدودیت WIP چیست؟ چطور کار نیمه‌تمام را کم کنیم؟","description":"راهنمای عملی محدودکردن کارهای در جریان برای کاهش چندوظیفگی، صف کارهای نیمه‌تمام و بهبود جریان تحویل در تیم‌ها.","datePublished":"2026-12-30","dateModified":"2026-12-30","inLanguage":"fa","author":{"@type":"Person","name":"Mahsa Elyasi","url":"https://maahsaelyasi-cloud.github.io/mahsa-portfolio/"},"publisher":{"@type":"Person","name":"Mahsa Elyasi","url":"https://maahsaelyasi-cloud.github.io/mahsa-portfolio/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://maahsaelyasi-cloud.github.io/mahsa-portfolio/insights/wip-limits-team-flow.html"}}
+</script>
+</head>
+<body>
+<header><a href="../">مهسا الیاسی | Mahsa Elyasi</a></header>
+<main>
+<p class="back-to-insights"><a href="./">← بازگشت به یادداشت‌ها</a></p>
+<div class="eyebrow">AGILE MANAGEMENT · KANBAN · FLOW IMPROVEMENT</div>
+<h1>محدودیت WIP چیست؟ چطور کار نیمه‌تمام را کم کنیم؟</h1>
+<div class="meta-row"><span>نویسنده: مهسا الیاسی</span><span>۳۰ دسامبر ۲۰۲۶</span><span>راهنمای کاربردی</span></div>
+<p class="lead">گاهی در یک تیم همه مشغول‌اند؛ چند کار هم‌زمان در حال انجام است، پیام‌ها و درخواست‌ها پشت سر هم می‌رسند و برد کاری پر از کارت‌های «در حال انجام» است. بااین‌حال، تعداد کارهایی که واقعاً به پایان می‌رسند چندان زیاد نیست. این وضعیت لزوماً نشانه کم‌کاری افراد نیست؛ ممکن است سیستم بیش از ظرفیت واقعی خود، کار را وارد جریان کرده باشد.</p>
+
+<h2>WIP چیست و چرا باید به آن توجه کنیم؟</h2>
+<p><span dir="ltr">WIP</span> مخفف <span dir="ltr">Work in Progress</span> و به معنای کارهای در جریان است؛ یعنی کارهایی که وارد فرایند شده‌اند، شروع شده‌اند اما هنوز به نقطه پایان یا تحویل نرسیده‌اند. در یک تیم نرم‌افزاری، این موارد می‌توانند قابلیت‌های در حال توسعه، باگ‌های در دست بررسی، کدهای منتظر بازبینی یا درخواست‌هایی باشند که هنوز تکمیل نشده‌اند.</p>
+<p>محدودیت WIP سیاستی روشن برای تعیین حداکثر تعداد کارهایی است که می‌توانند هم‌زمان در یک مرحله یا در کل جریان کار فعال باشند. هدف آن بیکار نگه‌داشتن افراد نیست؛ هدف این است که کار تازه فقط زمانی شروع شود که ظرفیت واقعی برای پیش‌بردن آن وجود دارد. راهنمای رسمی Kanban این اصل را یکی از شیوه‌های کلیدی برای ایجاد سیستم کششی و بهبود جریان می‌داند. <a href="https://kanban.university/kanban-guide/" target="_blank" rel="noopener">راهنمای رسمی Kanban</a></p>
+
+<h2>چرا شروع‌کردن کار بیشتر، الزاماً تحویل بیشتری ایجاد نمی‌کند؟</h2>
+<p>وقتی چند کار هم‌زمان باز می‌مانند، توجه افراد میان موضوع‌های مختلف جابه‌جا می‌شود. هر بار تغییر زمینه کاری، بخشی از زمان و تمرکز را صرف به‌یادآوردن وضعیت قبلی، پیدا کردن اطلاعات و بازسازی مسیر حل مسئله می‌کند. در نتیجه ممکن است افراد پرمشغله باشند، اما کارها مدت بیشتری در انتظار بمانند.</p>
+<p>انباشت کار نیمه‌تمام چند پیامد رایج دارد:</p>
+<ul>
+<li><strong>افزایش زمان انتظار:</strong> یک کار ممکن است ساعت‌ها یا روزها منتظر بازبینی، تصمیم یا ظرفیت تخصصی بماند.</li>
+<li><strong>کاهش تمرکز:</strong> جابه‌جایی مکرر میان کارها، پیوستگی ذهنی لازم برای حل مسئله را دشوار می‌کند.</li>
+<li><strong>پنهان‌شدن گلوگاه‌ها:</strong> وقتی همه مرحله‌ها پر از کار هستند، تشخیص اینکه دقیقاً کدام بخش جریان را کند کرده سخت‌تر می‌شود.</li>
+<li><strong>افزایش ریسک تغییر اولویت:</strong> با ورود درخواست فوری جدید، کارهای قبلی نیمه‌تمام می‌مانند و هزینه بازگشت به آن‌ها بالا می‌رود.</li>
+</ul>
+<p>راهنمای Kanban University تأکید می‌کند که تمرکز صرف بر استفاده صددرصدی از ظرفیت افراد می‌تواند جریان را تضعیف کند؛ زیرا در کار دانشی، تغییر مداوم زمینه و نبود ظرفیت آزاد برای پاسخ به نوسان‌ها به تأخیر منجر می‌شود. <a href="https://kanban.university/kanban-guide/" target="_blank" rel="noopener">Kanban University – The Official Guide</a></p>
+
+<h2>محدودیت WIP چطور کار می‌کند؟</h2>
+<p>فرض کنید در ستون «در حال توسعه» یک تیم، هم‌زمان هفت کار وجود دارد. اعضا روی چند مورد کار می‌کنند، اما تعدادی از آن‌ها منتظر پاسخ، بازبینی یا رفع مانع‌اند. اگر تیم برای این مرحله سقف چهار کار فعال تعیین کند، وقتی چهار ظرفیت پر شد، کار جدیدی وارد این مرحله نمی‌شود. به‌جای آن، اعضا کمک می‌کنند کارهای موجود به مرحله بعد برسند، مانع‌ها را برطرف کنند یا بازبینی‌های عقب‌مانده را انجام دهند.</p>
+<div class="panel"><strong>مثال ساده:</strong><br>فرض کنید تیمی با ۶ نفر، برای مرحله توسعه سقف ۴ کار فعال تعیین می‌کند. وقتی هر چهار ظرفیت پر شد، درخواست جدید به‌صورت خودکار وارد توسعه نمی‌شود. تیم ابتدا وضعیت چهار کار موجود را بررسی می‌کند و برای تمام‌کردن، رفع مانع یا کمک به هم‌تیمی‌ها اقدام می‌کند. عدد ۴ در این مثال صرفاً فرضی است و نسخه آماده برای همه تیم‌ها نیست.</div>
+<p>در این مدل، کار جدید بر اساس ظرفیت آزاد «کشیده» می‌شود، نه اینکه صرفاً با هر درخواست تازه به جریان تحمیل شود. راهنمای Kanban برای تیم‌های Scrum نیز محدودکردن کارهای شروع‌شده اما تمام‌نشده را ضروری می‌داند و توضیح می‌دهد که این کار، مبنای ایجاد سیستم Pull است. <a href="https://www.scrum.org/resources/kanban-guide-scrum-teams" target="_blank" rel="noopener">The Kanban Guide for Scrum Teams</a></p>
+
+<h2>چطور برای تیم خود محدودیت WIP تعیین کنیم؟</h2>
+<p>تعیین محدودیت نباید با حدس مدیریتی یا کپی‌کردن عدد یک تیم دیگر انجام شود. بهتر است از جریان واقعی کار شروع کنیم و عدد را به‌عنوان فرضیه‌ای برای یادگیری ببینیم.</p>
+<h3>۱. جریان واقعی کار را شفاف کنید</h3>
+<p>برد تیم باید مرحله‌هایی را نشان دهد که کار واقعاً از آن‌ها عبور می‌کند؛ نه صرفاً چند ستون عمومی مثل «انجام‌دادنی»، «در حال انجام» و «تمام‌شده». اگر بازبینی، تست، تأیید محصول یا انتظار برای تصمیم مرحله‌ای مستقل و اثرگذار است، آن را در جریان قابل مشاهده کنید.</p>
+<h3>۲. محل انباشت کار را پیدا کنید</h3>
+<p>به تعداد کارت‌های هر مرحله، مدت ماندن آن‌ها و علت توقف توجه کنید. اگر کارها مرتب در مرحله بازبینی جمع می‌شوند، احتمالاً مسئله فقط تعداد کارهای توسعه نیست؛ شاید ظرفیت بازبینی، مهارت‌های موردنیاز یا سیاست ورود کار به این مرحله باید بررسی شود.</p>
+<h3>۳. یک سقف آزمایشی و قابل توضیح انتخاب کنید</h3>
+<p>برای یک مرحله مشخص، عددی انتخاب کنید که تیم بتواند منطق آن را توضیح دهد. می‌توانید از ظرفیت فعلی و الگوی مشاهده‌شده شروع کنید؛ اما لازم نیست عدد محدودیت دقیقاً برابر تعداد اعضای تیم باشد. اندازه و پیچیدگی کارها، تخصص‌های کمیاب، کارهای اضطراری و وابستگی مرحله‌ها نیز اهمیت دارند.</p>
+<h3>۴. وقتی سقف پر شد، کار جدید را متوقف و به جریان موجود کمک کنید</h3>
+<p>محدودیت WIP زمانی معنا دارد که تیم در عمل به آن پایبند بماند. اگر سقف پر شد، به‌جای بازکردن یک کار تازه، بپرسید چه چیزی مانع تکمیل کارهای فعلی است و چه کمکی می‌تواند آن‌ها را جلو ببرد. این کمک ممکن است بازبینی، تست، شفاف‌سازی نیازمندی یا رفع یک وابستگی باشد.</p>
+<h3>۵. نتیجه را با داده و گفت‌وگو بازبینی کنید</h3>
+<p>پس از یک بازه آزمایشی، روند زمان چرخه، تعداد کارهای تکمیل‌شده، سن کارهای باز و محل انتظار را بررسی کنید. اگر محدودیت باعث صف پنهان، افت کیفیت یا انتظار غیرضروری شده، علت را پیدا و سیاست را اصلاح کنید. محدودیت WIP یک عدد مقدس و دائمی نیست؛ یک سیاست عملیاتی برای مدیریت جریان است.</p>
+
+<h2>چه چیزهایی را اندازه بگیریم؟</h2>
+<ul>
+<li><strong>Cycle Time:</strong> مدت زمانی که یک کار از شروع تا تکمیل در سیستم می‌گذراند.</li>
+<li><strong>Throughput:</strong> تعداد کارهایی که در یک بازه مشخص تکمیل می‌شوند.</li>
+<li><strong>Work Item Age:</strong> مدت زمانی که یک کارِ هنوز تکمیل‌نشده در جریان بوده است.</li>
+<li><strong>WIP:</strong> تعداد کارهای شروع‌شده و تمام‌نشده در کل سیستم یا هر مرحله.</li>
+</ul>
+<p>این شاخص‌ها را در کنار هم بخوانید. کاهش WIP به‌تنهایی موفقیت نیست؛ اگر کارها فقط از ستون «در حال انجام» به صفی پنهان منتقل شوند، مسئله حل نشده است. همین‌طور افزایش تعداد کارهای تکمیل‌شده نباید به قیمت افت کیفیت یا فشار ناپایدار بر افراد باشد. هدف، جریان قابل پیش‌بینی و تحویل ارزش است، نه پر نگه‌داشتن دائمی همه افراد.</p>
+<p>برای آشنایی بیشتر با شیوه استفاده از محدودیت‌ها در بردهای Kanban و تشخیص گلوگاه‌ها، می‌توانید مطلب <a href="https://www.atlassian.com/agile/kanban/wip-limits" target="_blank" rel="noopener">Atlassian درباره WIP Limits</a> را نیز مطالعه کنید.</p>
+
+<h2>اشتباه‌های رایج در اجرای محدودیت WIP</h2>
+<ul>
+<li><strong>تعیین عدد بدون مشارکت تیم:</strong> اگر منطق محدودیت روشن نباشد، افراد آن را مانع کار خود می‌بینند، نه ابزاری برای بهبود جریان.</li>
+<li><strong>بالا بردن سقف به محض رسیدن به آن:</strong> پرشدن مکرر ظرفیت، فرصتی برای دیدن گلوگاه است؛ نه دلیلی خودکار برای افزایش عدد.</li>
+<li><strong>نادیده‌گرفتن صف‌های خارج از برد:</strong> اگر کار از مرحله‌ای خارج شود اما همچنان منتظر تأیید یا پاسخ بماند، WIP واقعی پنهان شده است.</li>
+<li><strong>تبدیل محدودیت به ابزار کنترل فردی:</strong> WIP باید به بهبود سیستم کمک کند، نه رتبه‌بندی یا سرزنش افراد.</li>
+<li><strong>استفاده از یک عدد ثابت برای همه مراحل:</strong> ماهیت کار و ظرفیت هر مرحله متفاوت است؛ محدودیت‌ها باید با جریان واقعی تناسب داشته باشند.</li>
+</ul>
+
+<h2>از کجا شروع کنیم؟ چک‌لیست یک آزمایش دو هفته‌ای</h2>
+<div class="panel"><ul>
+<li>یک جریان کاری مشخص را انتخاب کنید؛ نه کل سازمان را یک‌باره.</li>
+<li>مرحله‌های واقعی کار و صف‌های انتظار را روی برد نمایش دهید.</li>
+<li>وضعیت فعلی WIP و زمان ماندن کارها را ثبت کنید.</li>
+<li>برای یک یا دو مرحله پرتراکم، محدودیت آزمایشی تعیین کنید.</li>
+<li>با تیم توافق کنید هنگام پرشدن ظرفیت، کار جدید شروع نشود و اولویت با تکمیل یا رفع مانع باشد.</li>
+<li>در پایان هر روز، موارد مسدود و علت انباشت را کوتاه مرور کنید.</li>
+<li>پس از دو هفته، روند WIP، Cycle Time، Throughput و کیفیت را با وضعیت اولیه مقایسه کنید.</li>
+<li>بر اساس شواهد، محدودیت را حفظ، اصلاح یا آزمایش دیگری طراحی کنید.</li>
+</ul></div>
+
+<h2>جمع‌بندی: به‌جای شروع بیشتر، تمام‌کردن را آسان‌تر کنیم</h2>
+<p>محدودیت WIP قرار نیست سرعت افراد را با فشار بیشتر بالا ببرد. این سیاست کمک می‌کند سازمان و تیم، فاصله میان شروع کار و تحویل ارزش را جدی بگیرند. وقتی کارهای نیمه‌تمام کمتر شوند، انتظارها و گلوگاه‌ها آشکارتر می‌شوند و اعضا فرصت پیدا می‌کنند به‌جای پراکنده‌کردن توجه، برای تکمیل کارهای مهم با یکدیگر همکاری کنند.</p>
+<p>اگر تیم شما همیشه مشغول است اما تحویل‌ها قابل پیش‌بینی نیستند، شاید سؤال مفید این نباشد که «چطور کار بیشتری شروع کنیم؟»؛ بهتر است بپرسیم: «چه چیزی مانع تمام‌شدن کارهایی است که همین حالا شروع کرده‌ایم؟»</p>
+
+<div class="related"><strong>مطالب مرتبط</strong><ul>
+<li><a href="./managing-cross-team-dependencies-agile.html">مدیریت وابستگی بین تیم‌ها در پروژه‌های چابک</a></li>
+<li><a href="./designing-cross-functional-pods-case-study.html">طراحی ۵ POD کراس‌فانکشنال در یک گروه ۳۵ نفره</a></li>
+<li><a href="./kpi-from-measurement-to-improvement.html">KPI چیست و چطور از اندازه‌گیری به بهبود عملکرد برسیم؟</a></li>
+</ul></div>
+<h2>منابع و مطالعه بیشتر</h2>
+<ul class="sources">
+<li><a href="https://kanban.university/kanban-guide/" target="_blank" rel="noopener">Kanban University – The Official Guide to the Kanban Method</a></li>
+<li><a href="https://www.scrum.org/resources/kanban-guide-scrum-teams" target="_blank" rel="noopener">Scrum.org – The Kanban Guide for Scrum Teams</a></li>
+<li><a href="https://www.atlassian.com/agile/kanban/wip-limits" target="_blank" rel="noopener">Atlassian – Working with WIP limits for Kanban</a></li>
+</ul>
+</main>
+<footer>مهسا الیاسی | مدیریت چابک، اجرای استراتژی و بهبود عملکرد سازمانی</footer>
+</body></html>
