@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://maahsaelyasi-cloud.github.io/mahsa-portfolio/insights/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -93,6 +93,12 @@
   <url>
     <loc>https://maahsaelyasi-cloud.github.io/mahsa-portfolio/insights/strategic-initiatives-resource-allocation.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://maahsaelyasi-cloud.github.io/mahsa-portfolio/insights/designing-cross-functional-pods-case-study.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
